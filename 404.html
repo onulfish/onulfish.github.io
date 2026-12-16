@@ -27,6 +27,8 @@
 
   </head>
   <body class="p-body">
+    <script>/* 웹 버전(/app/)의 안쪽 주소로 바로 들어오거나 새로고침하면, 404 대신 웹 버전을 불러온다 */
+    if(location.pathname.indexOf('/app/')===0){document.documentElement.style.visibility='hidden';fetch('/app/index.html').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){document.open();document.write(h);document.close()}).catch(function(){location.replace('/')})}</script>
     <a class="skip" href="#main">본문으로 건너뛰기</a>
     <header class="site-head is-stuck" id="top">
       <div class="wrap head-row">
@@ -56,10 +58,10 @@
         </header>
         <section class="p-sec">
           <ul class="p-links">
-            <li><a href="/fish/"><i class="ph ph-fish-simple" aria-hidden="true"></i>어종 도감 99종 (금지체장·금어기)</a></li>
+            <li><a href="/fish/"><i class="ph ph-fish-simple" aria-hidden="true"></i>어종 도감 104종 (금지체장·금어기)</a></li>
             <li><a href="/closed-season/"><i class="ph ph-calendar-x" aria-hidden="true"></i>금어기 달력</a></li>
             <li><a href="/season/10/"><i class="ph ph-calendar-blank" aria-hidden="true"></i>이달의 낚시 어종</a></li>
-            <li><a href="/guide/"><i class="ph ph-book-open-text" aria-hidden="true"></i>초보를 위한 낚시 상식 75편</a></li>
+            <li><a href="/guide/"><i class="ph ph-book-open-text" aria-hidden="true"></i>초보를 위한 낚시 상식 76편</a></li>
             <li><a href="/faq/"><i class="ph ph-question" aria-hidden="true"></i>자주 묻는 질문</a></li>
             <li><a href="/"><i class="ph ph-house" aria-hidden="true"></i>오늘낚시 홈</a></li>
           </ul>
