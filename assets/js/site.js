@@ -175,7 +175,7 @@
     postersEl.innerHTML = shown
       .map(
         (g) => `<button class="poster${g.slug === current ? ' is-current' : ''}" type="button" data-slug="${g.slug}" aria-label="${pad2(g.num)}편 ${g.title} 재생">
-          <img src="assets/img/posters/${g.slug}.webp" alt="" loading="lazy" width="360" height="640" />
+          <img src="/assets/img/posters/${g.slug}.webp" alt="" loading="lazy" width="360" height="640" />
           <span class="num">${pad2(g.num)}</span>
           <span class="play"><i class="ph-fill ph-play" aria-hidden="true"></i></span>
         </button>`,
@@ -194,8 +194,8 @@
     const g = guides.find((x) => x.slug === slug);
     if (!g) return;
     current = slug;
-    player.src = `assets/video/${slug}.mp4`;
-    player.poster = `assets/img/posters/${slug}.webp`;
+    player.src = `/assets/video/${slug}.mp4`;
+    player.poster = `/assets/img/posters/${slug}.webp`;
     player.setAttribute('aria-label', `${g.title} 영상`);
     $('#playerTitle').textContent = `${pad2(g.num)} ${g.title}`;
     $('#playerSub').textContent = `${g.cat === 'sea' ? '바다' : '민물'} · ${fmtSec(g.sec)}`;
@@ -239,7 +239,7 @@
     soundBtn.firstElementChild.className = `ph ${player.muted ? 'ph-speaker-slash' : 'ph-speaker-high'}`;
   });
 
-  fetch('assets/data/guides.json')
+  fetch('/assets/data/guides.json')
     .then((r) => r.json())
     .then((d) => {
       guides = d;
@@ -276,7 +276,7 @@
         if (s.rule) tags.push(`<span class="tag ${/보호|교란/.test(s.rule) ? 'warn' : 'rule'}">${s.rule}</span>`);
         if (s.guide) tags.push('<span class="tag video"><i class="ph-fill ph-play" aria-hidden="true"></i>1분 영상</span>');
         return `<article class="fish">
-          <figure><img src="assets/img/species/${s.id}.webp" alt="${s.name} 그림" loading="lazy" /></figure>
+          <figure><img src="/assets/img/species/${s.id}.webp" alt="${s.name} 그림" loading="lazy" /></figure>
           <div class="body"><h3><a class="fish-link" href="/fish/${s.id}/">${s.name}</a></h3><div class="tags">${tags.join('')}</div></div>
         </article>`;
       })
@@ -298,7 +298,7 @@
     renderFish();
   });
   fishSearch.addEventListener('input', renderFish);
-  fetch('assets/data/species.json')
+  fetch('/assets/data/species.json')
     .then((r) => r.json())
     .then((d) => {
       species = d;
