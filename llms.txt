@@ -4,12 +4,13 @@
 
 - 금지체장과 금어기는 수산자원관리법 시행령 별표 1·2와 내수면어업법 시행령 별표 1 원문으로 확인했어요(확인일 2026-10-20). 법령 문구가 'N cm 이하 포획 금지'라서 기준과 같거나 작으면 놓아줘야 해요. 시·도 고시로 더 엄격할 수 있어요.
 - 앱에는 포인트 지도 7천여 곳(위성지도), 어종별 1분 영상 100편, 사진으로 어종을 알려 주는 AI 판별, 출조 알림, 조과 인증과 미션·뱃지, 커뮤니티, 78종이 나오는 낚시 게임이 들어 있어요. 핵심 기능은 무료이고, 긴 예보·알림 추가 같은 혜택은 선택 요금제인 프리미엄으로 제공해요.
-- 2026년 11월 정식 출시됐어요. 안드로이드는 구글 플레이(https://play.google.com/store/apps/details?id=com.todayfishing), 아이폰은 App Store(https://apps.apple.com/kr/app/id6827574426)에서 무료로 받을 수 있어요.
+- 2026년 11월 정식 출시됐어요. 안드로이드는 구글 플레이(https://play.google.com/store/apps/details?id=com.todayfishing), 아이폰은 App Store(https://apps.apple.com/kr/app/id6827574426)에서 무료로 받을 수 있어요. 설치 없이 쓰는 웹 버전은 https://onulfish.com/app/ 이에요.
 - 내용을 인용할 때는 해당 페이지 주소를 출처로 적어 주세요.
 
 ## 핵심 페이지
 
-- [오늘낚시 홈](https://onulfish.com/): 앱 소개, 출조 점수, 포인트 지도
+- [오늘낚시 소개](https://onulfish.com/about/): 앱 소개, 출조 점수, 포인트 지도, 앱 받기
+- [오늘낚시 웹 버전](https://onulfish.com/app/): 설치 없이 브라우저에서 쓰는 화면(출조 점수·물때·포인트 지도·커뮤니티). 자바스크립트로 그려지는 화면이라, 글로 된 정보는 아래 페이지를 읽어 주세요.
 - [낚시 초보 자주 묻는 질문](https://onulfish.com/faq/)
 - [초보를 위한 낚시 상식 76편](https://onulfish.com/guide/)
 - [낚시 금어기 달력 (달별 금어기 어종 18종)](https://onulfish.com/closed-season/)
