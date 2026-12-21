@@ -565,6 +565,28 @@ a {
   color: var(--yellow-ink);
   box-shadow: 0 14px 34px -12px rgb(255 217 90 / 0.55);
 }
+/* 12-21: 첫 화면의 으뜸 버튼은 옆 버튼보다 크고 글자도 진하게(글자가 흐려 보인다는 지적) */
+.hero-cta .btn-primary {
+  min-height: 60px;
+  padding: 0 32px;
+  font-size: 19px;
+  font-weight: 800;
+  color: #1a1400;
+  box-shadow:
+    0 0 0 4px rgb(255 217 90 / 0.22),
+    0 16px 36px -12px rgb(255 217 90 / 0.6);
+}
+.hero-cta .btn-primary i {
+  font-size: 22px;
+}
+.hero-cta {
+  align-items: center;
+}
+@media (max-width: 560px) {
+  .hero-cta .btn-primary {
+    width: 100%;
+  }
+}
 .hero .btn-primary:hover {
   background: #ffe58c;
 }
